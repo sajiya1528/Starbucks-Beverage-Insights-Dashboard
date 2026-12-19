@@ -10,7 +10,7 @@ This project focuses on analyzing Starbucks beverage data and presenting meaning
 
 ## 📊 Dashboard Preview
 
-![Starbucks Beverage Insights Dashboard](Starbucks-Dashboard.w)
+![Starbucks Beverage Insights Dashboard](https://github.com/sajiya1528/Starbucks-Beverage-Insights-Dashboard/blob/main/Starbucks-Dashboard.png)
 
 ## 📈 Key Performance Indicators (KPIs)
 
